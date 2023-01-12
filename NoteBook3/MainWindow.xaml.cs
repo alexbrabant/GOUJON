@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Logic;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -20,14 +21,17 @@ namespace NoteBook3
     /// </summary>
     public partial class MainWindow : Window
     {
+        private Notebook notebook;
         public MainWindow()
         {
             InitializeComponent();
+            notebook = new Notebook();
         }
 
         private void GoEditUnits(object sender, RoutedEventArgs e)
         {
-
+            EditUnitsWindow second = new EditUnitsWindow(notebook);
+            second.Show();
         }
     }
 }
