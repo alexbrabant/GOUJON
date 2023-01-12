@@ -7,6 +7,19 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Image Grid.Row="1" Grid.Column="1" Source="hat-diplome.png"/>
+        <Button Grid.Column="0" Grid.Row="0" Content="Saisir les matières" Margin="20" Click="GoEditUnits" />
+        <Button Grid.Column="2" Grid.Row="0" Content="Rentrer un examen" Margin="20" />
+        <Button Grid.Column="1" Grid.Row="2" Content="Afficher les moyennes" Margin="20" />
     </Grid>
 </Window>

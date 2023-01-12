@@ -24,5 +24,10 @@ namespace NoteBook3
         {
             InitializeComponent();
         }
+
+        private void GoEditUnits(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
