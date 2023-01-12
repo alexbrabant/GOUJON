@@ -1,20 +1,13 @@
 ﻿using System;
+using System.Xml.Linq;
 
 namespace Logic
 {
-    public class Role
+    public class Role : EducationalElement
     {
-        private float coef;
         private Unit unit;
         private Module module;
-        public float Coef
-        {
-            get => coef;
-            set
-            {
-                if (value <= 0) throw new Exception("The coef must not be less or equal to 0");
-                coef = value;
-            }
-        }
+        public Unit Unit { get => unit; set => unit = value; }
+        public Module Module { get => module; set => module = value; }        
     }
 }

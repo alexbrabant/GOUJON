@@ -8,5 +8,9 @@ namespace Logic
 {
     public class Module : EducationalElement
     {
+        public override string ToString()
+        {
+            return Name;
+        }
     }
 }

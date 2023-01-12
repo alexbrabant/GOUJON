@@ -33,5 +33,11 @@ namespace NoteBook3
             EditUnitsWindow second = new EditUnitsWindow(notebook);
             second.Show();
         }
+
+        private void GoEditExam(object sender, RoutedEventArgs e)
+        {
+            EditExamWindow second = new EditExamWindow(notebook);
+            second.Show();
+        }
     }
 }

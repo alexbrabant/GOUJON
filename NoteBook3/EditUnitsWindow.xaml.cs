@@ -34,6 +34,7 @@ namespace NoteBook3
             units.Items.Clear();
             foreach (var item in list)
                 units.Items.Add(item);
+            modules.Items.Clear();
         }
 
         private void EditUnit(object sender, MouseButtonEventArgs e)
@@ -82,24 +83,57 @@ namespace NoteBook3
             }
         }
 
+        private void DrawModules()
+        {
+            if (units.SelectedItem is Unit unit)
+            {
+                var list = unit.ListRoles();
+                modules.Items.Clear();
+                foreach (Role m in list)
+                    modules.Items.Add(m);
+            }
+        }
+
         private void EditModule(object sender, MouseButtonEventArgs e)
         {
-
+            if (modules.SelectedItem is Role m)
+            {
+                EditElementWindow window = new EditElementWindow(m);
+                if (window.ShowDialog() == true)
+                    DrawModules();
+            }
         }
 
         private void CreateModule(object sender, RoutedEventArgs e)
         {
-
+            if (units.SelectedItem is Unit unit)
+            {
+                Role m = new Role();
+                EditElementWindow window = new EditElementWindow(m);
+                if (window.ShowDialog() == true)
+                {
+                    unit.AddRole(m);
+                    notebook.AddModule(m.Name);
+                    DrawModules();
+                }
+            }
         }
 
         private void RemoveModule(object sender, RoutedEventArgs e)
         {
-
+            if (modules.SelectedItem is Role m)
+            {
+                if (units.SelectedItem is Unit u)
+                {
+                    u.Remove(m);
+                    DrawModules();
+                }
+            }
         }
 
         private void SelectUnit(object sender, SelectionChangedEventArgs e)
         {
-
+            DrawModules();
         }
     }
 }

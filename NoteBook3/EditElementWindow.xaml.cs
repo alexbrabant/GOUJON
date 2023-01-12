@@ -26,7 +26,7 @@ namespace NoteBook3
             InitializeComponent();
             element = elt;
             name.Text = element.Name;
-            coef.Text = "100";
+            coef.Text = element.Coef.ToString();
         }
 
         private void Validate(object sender, RoutedEventArgs e)
@@ -34,7 +34,7 @@ namespace NoteBook3
             try
             {
                 element.Name = name.Text;
-                //element.Coef = (float)Convert.ToDouble(coef.Text);
+                element.Coef = (float)Convert.ToDouble(coef.Text);
                 DialogResult = true;
             }
             catch (Exception x)

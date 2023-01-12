@@ -9,6 +9,7 @@ namespace Logic
     public class EducationalElement
     {
         private string name;
+        private float coef = 0;
         public string Name
         {
             get => name;
@@ -18,9 +19,18 @@ namespace Logic
                 name = value;
             }
         }
+        public float Coef
+        {
+            get => coef;
+            set
+            {
+                if (value < 0) throw new Exception("The coef must not be less or equal to 0");
+                coef = value;
+            }
+        }
         public override string ToString()
         {
-            return name;
+            return Name + " (" + coef.ToString() + ")";
         }
     }
 }
