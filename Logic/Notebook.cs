@@ -20,6 +20,10 @@ namespace Logic
         {
             units.Remove(unit);
         }
+        public Module[] ListModules()
+        {
+            return modules.ToArray();
+        }
         public void AddModule(string name)
         {
             // teste si le module n'existe pas encore
@@ -31,16 +35,11 @@ namespace Logic
             }
                 //throw new Exception("A module with this name already exists");
         }
-        public Module[] ListModules()
-        {
-            return modules.ToArray();
-        }
-
-        public void AddExam(Exam exam) => exams.Add(exam);
-
+        
         public Exam[] ListExams()
         {
             return exams.ToArray();
         }
+        public void AddExam(Exam exam) => exams.Add(exam);
     }
 }

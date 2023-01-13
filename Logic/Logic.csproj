@@ -49,5 +49,8 @@
     <Compile Include="Role.cs" />
     <Compile Include="Unit.cs" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Logic.mdj" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

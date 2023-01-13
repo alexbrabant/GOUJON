@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Logic
 {
-    public class EducationalElement
+    public abstract class EducationalElement
     {
         private string name;
         private float coef = 0;
