@@ -113,7 +113,7 @@ namespace NoteBook3
                 if (window.ShowDialog() == true)
                 {
                     unit.AddRole(m);
-                    notebook.AddModule(m.Name);
+                    notebook.AddModule(m.Name);// Vérifiera doublon
                     DrawModules();
                 }
             }

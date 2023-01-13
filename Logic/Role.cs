@@ -1,7 +1,4 @@
-﻿using System;
-using System.Xml.Linq;
-
-namespace Logic
+﻿namespace Logic
 {
     public class Role : EducationalElement
     {

@@ -35,10 +35,10 @@ namespace NoteBook3
                 exams.Items.Add(e);
             }
             scores.Items.Clear();
-            /*foreach (AvgScore avg in notebook.ComputeScores())
+            foreach (AvgScore avg in notebook.ComputeScores())
             {
                 scores.Items.Add(avg);
-            }*/
+            }
         }
         private void CloseWindow(object sender, RoutedEventArgs e)
         {
