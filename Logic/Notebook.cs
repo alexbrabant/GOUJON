@@ -32,8 +32,7 @@ namespace Logic
                 Module module = new Module();
                 module.Name = name;
                 modules.Add(module);
-            }
-                //throw new Exception("A module with this name already exists");
+            }   
         }
         
         public Exam[] ListExams()

@@ -68,5 +68,6 @@ namespace Logic
                    score == exam.score &&
                    module.Equals(exam.Module);
         }
+
     }
 }

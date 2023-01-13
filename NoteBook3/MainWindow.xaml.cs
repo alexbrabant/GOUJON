@@ -39,5 +39,11 @@ namespace NoteBook3
             EditExamWindow second = new EditExamWindow(notebook);
             second.Show();
         }
+
+        private void GoListExams(object sender, RoutedEventArgs e)
+        {
+            ListExamsWindow second = new ListExamsWindow(notebook);
+            second.Show();
+        }
     }
 }
