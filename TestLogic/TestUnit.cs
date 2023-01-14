@@ -38,7 +38,7 @@ namespace TestLogic
             m.Coef = 1.5f;
             m.Name = "test";
             unit.AddRole(m);
-            unit.Remove(m);
+            unit.RemoveRole(m);
             var list = unit.ListRoles();
             Assert.Empty(list);
             unit.AddRole(m);
@@ -46,7 +46,7 @@ namespace TestLogic
             m2.Coef = 3;
             m2.Name = "dummy";
             unit.AddRole(m2);
-            unit.Remove(m);
+            unit.RemoveRole(m);
             list = unit.ListRoles();
             Assert.Single(list);
             Assert.Same(m2, list[0]);

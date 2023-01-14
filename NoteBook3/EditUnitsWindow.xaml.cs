@@ -1,17 +1,8 @@
 ﻿using Logic;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
 using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
 
 namespace NoteBook3
 {
@@ -27,7 +18,6 @@ namespace NoteBook3
             this.notebook = notebook;
             DrawUnits();
         }
-
         private void DrawUnits()
         {
             var list = notebook.ListUnits();
@@ -36,7 +26,6 @@ namespace NoteBook3
                 units.Items.Add(item);
             modules.Items.Clear();
         }
-
         private void EditUnit(object sender, MouseButtonEventArgs e)
         {
             if (units.SelectedItem is Unit unit)
@@ -48,7 +37,6 @@ namespace NoteBook3
                 }
             }
         }
-
         private void AddUnit(object sender, RoutedEventArgs e)
         {
             try
@@ -66,7 +54,6 @@ namespace NoteBook3
                 MessageBox.Show(x.Message);
             }
         }
-
         private void RemoveUnit(object sender, RoutedEventArgs e)
         {
             try
@@ -82,7 +69,10 @@ namespace NoteBook3
                 MessageBox.Show(x.Message);
             }
         }
-
+        private void SelectUnit(object sender, SelectionChangedEventArgs e)
+        {
+            DrawModules();
+        }
         private void DrawModules()
         {
             if (units.SelectedItem is Unit unit)
@@ -93,7 +83,6 @@ namespace NoteBook3
                     modules.Items.Add(m);
             }
         }
-
         private void EditModule(object sender, MouseButtonEventArgs e)
         {
             if (modules.SelectedItem is Role m)
@@ -103,8 +92,7 @@ namespace NoteBook3
                     DrawModules();
             }
         }
-
-        private void CreateModule(object sender, RoutedEventArgs e)
+        private void AddModule(object sender, RoutedEventArgs e)
         {
             if (units.SelectedItem is Unit unit)
             {
@@ -118,22 +106,16 @@ namespace NoteBook3
                 }
             }
         }
-
         private void RemoveModule(object sender, RoutedEventArgs e)
         {
-            if (modules.SelectedItem is Role m)
+            if (modules.SelectedItem is Role r)
             {
                 if (units.SelectedItem is Unit u)
                 {
-                    u.Remove(m);
+                    u.RemoveRole(r);
                     DrawModules();
                 }
             }
-        }
-
-        private void SelectUnit(object sender, SelectionChangedEventArgs e)
-        {
-            DrawModules();
-        }
+        }        
     }
 }

@@ -25,7 +25,7 @@
         <Button Grid.Column="1" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Content="Remove" Padding="10" MinWidth="80" Click="RemoveUnit" />
         <Label Grid.Row="0" Grid.Column="2" Content="Modules :" VerticalContentAlignment="Bottom" Margin="10" Grid.ColumnSpan="2" />
         <ListBox x:Name="modules" Grid.Row="1" Margin="10" Grid.Column="2" Grid.ColumnSpan="2" MouseDoubleClick="EditModule" />
-        <Button Grid.Column="2" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Content="Add" Padding="10" MinWidth="80" Click="CreateModule"  />
+        <Button Grid.Column="2" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Content="Add" Padding="10" MinWidth="80" Click="AddModule"  />
         <Button Grid.Column="3" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Content="Remove" Padding="10" MinWidth="80" Click="RemoveModule"  />
     </Grid>
 </Window>

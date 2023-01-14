@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Logic
 {
@@ -26,7 +22,6 @@ namespace Logic
                 coef = value;
             }
         }
-
         public bool IsAbsent
         {
             get => isAbsent;
@@ -37,7 +32,6 @@ namespace Logic
                     Score = 0;
             }
         }
-
         public float Score
         {
             get => score;
@@ -47,7 +41,6 @@ namespace Logic
                 score = value;
             }
         }
-
         public Module Module
         {
             get => module;
@@ -57,7 +50,6 @@ namespace Logic
                 module = value;
             }
         }
-
         public override bool Equals(object obj)
         {
             return obj is Exam exam &&

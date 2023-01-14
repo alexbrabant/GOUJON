@@ -17,7 +17,7 @@ namespace Logic
         {
             roles.Add(r);
         }
-        public void Remove(Role r)
+        public void RemoveRole(Role r)
         {
             roles.Remove(r);
         }        
