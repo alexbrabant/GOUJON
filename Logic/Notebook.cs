@@ -34,7 +34,6 @@ namespace Logic
                 modules.Add(module);
             }   
         }
-        
         public Exam[] ListExams()
         {
             return exams.ToArray();
