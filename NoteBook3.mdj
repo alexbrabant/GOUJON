@@ -6461,7 +6461,7 @@
 									"font": "Arial;13;0",
 									"left": 206.5,
 									"top": 188.5,
-									"width": 69.2236328125,
+									"width": 68,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsJB2VK1Wcvw="
@@ -6660,7 +6660,7 @@
 									"font": "Arial;13;0",
 									"left": 205.5,
 									"top": 20.5,
-									"width": 64.15185546875,
+									"width": 63,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsJCPD62B+mA="
@@ -6859,7 +6859,7 @@
 									"font": "Arial;13;0",
 									"left": 205.5,
 									"top": 108.5,
-									"width": 63.4345703125,
+									"width": 62,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsJCjs62sjpI="
@@ -7058,7 +7058,7 @@
 									"font": "Arial;13;0",
 									"left": 194.5,
 									"top": 268.5,
-									"width": 89.4599609375,
+									"width": 89,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsJCwT63X4L0="
@@ -8782,9 +8782,9 @@
 														"$ref": "AAAAAAGFsJWsJLzlPMo="
 													},
 													"font": "Arial;13;0",
-													"left": 24.72998046875,
+													"left": 22.55908203125,
 													"top": 5,
-													"width": 54.4599609375,
+													"width": 52.64453125,
 													"height": 13,
 													"text": "List Units"
 												},
@@ -8797,7 +8797,7 @@
 													"font": "Arial;13;1",
 													"left": 5,
 													"top": 5,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -9933,9 +9933,9 @@
 														"$ref": "AAAAAAGFsKlHD74TmAQ="
 													},
 													"font": "Arial;13;0",
-													"left": 24.72998046875,
+													"left": 22.55908203125,
 													"top": 5,
-													"width": 50.130859375,
+													"width": 49.0263671875,
 													"height": 13,
 													"text": "Edit Unit"
 												},
@@ -9948,7 +9948,7 @@
 													"font": "Arial;13;1",
 													"left": 5,
 													"top": 5,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -10945,9 +10945,9 @@
 														"$ref": "AAAAAAGFsLIG8r8i1/I="
 													},
 													"font": "Arial;13;0",
-													"left": 32.72998046875,
+													"left": 30.55908203125,
 													"top": 13,
-													"width": 50.86083984375,
+													"width": 49.75,
 													"height": 13,
 													"text": "Add Unit"
 												},
@@ -10960,7 +10960,7 @@
 													"font": "Arial;13;1",
 													"left": 13,
 													"top": 13,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -11959,9 +11959,9 @@
 														"$ref": "AAAAAAGFsLlt5MAi3mI="
 													},
 													"font": "Arial;13;0",
-													"left": 32.72998046875,
+													"left": 30.55908203125,
 													"top": 13,
-													"width": 76.13720703125,
+													"width": 70.6845703125,
 													"height": 13,
 													"text": "Remove Unit"
 												},
@@ -11974,7 +11974,7 @@
 													"font": "Arial;13;1",
 													"left": 13,
 													"top": 13,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -12917,9 +12917,9 @@
 														"$ref": "AAAAAAGFsMUpVsEYCNc="
 													},
 													"font": "Arial;13;0",
-													"left": 32.72998046875,
+													"left": 30.55908203125,
 													"top": 5,
-													"width": 73.97900390625,
+													"width": 69.9736328125,
 													"height": 13,
 													"text": "List Modules"
 												},
@@ -12932,7 +12932,7 @@
 													"font": "Arial;13;1",
 													"left": 13,
 													"top": 5,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -14026,7 +14026,7 @@
 									"font": "Arial;13;0",
 									"left": 169.5,
 									"top": 44.5,
-									"width": 84.37548828125,
+									"width": 84,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsMdtTMItcxY="
@@ -14225,7 +14225,7 @@
 									"font": "Arial;13;0",
 									"left": 321.5,
 									"top": 100.5,
-									"width": 83.658203125,
+									"width": 83,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsMfpNsK5Hxg="
@@ -14424,7 +14424,7 @@
 									"font": "Arial;13;0",
 									"left": 250.5,
 									"top": 244.5,
-									"width": 89.447265625,
+									"width": 89,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsMf8fsLkxpI="
@@ -14623,7 +14623,7 @@
 									"font": "Arial;13;0",
 									"left": 151,
 									"top": 156.5,
-									"width": 109.68359375,
+									"width": 109,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsMgLSMMPb1g="
@@ -15902,7 +15902,7 @@
 									"font": "Arial;13;0",
 									"left": 174.5,
 									"top": 340.5,
-									"width": 69.2236328125,
+									"width": 68,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGFsMnvPsxWkTU="
@@ -16623,9 +16623,9 @@
 														"$ref": "AAAAAAGFsNz7pAXaRS4="
 													},
 													"font": "Arial;13;0",
-													"left": 32.72998046875,
+													"left": 30.55908203125,
 													"top": 29,
-													"width": 69.64990234375,
+													"width": 66.35546875,
 													"height": 13,
 													"text": "Edit Module"
 												},
@@ -16638,7 +16638,7 @@
 													"font": "Arial;13;1",
 													"left": 13,
 													"top": 29,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -17634,9 +17634,9 @@
 														"$ref": "AAAAAAGFsO4glQbw91U="
 													},
 													"font": "Arial;13;0",
-													"left": 24.72998046875,
+													"left": 22.55908203125,
 													"top": 5,
-													"width": 70.3798828125,
+													"width": 67.0791015625,
 													"height": 13,
 													"text": "Add Module"
 												},
@@ -17649,7 +17649,7 @@
 													"font": "Arial;13;1",
 													"left": 5,
 													"top": 5,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -19177,9 +19177,9 @@
 														"$ref": "AAAAAAGFua/BlfDEit8="
 													},
 													"font": "Arial;13;0",
-													"left": 32.72998046875,
+													"left": 30.55908203125,
 													"top": 5,
-													"width": 95.65625,
+													"width": 88.013671875,
 													"height": 13,
 													"text": "Remove Module"
 												},
@@ -19192,7 +19192,7 @@
 													"font": "Arial;13;1",
 													"left": 13,
 													"top": 5,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -20060,9 +20060,9 @@
 														"$ref": "AAAAAAGFuezbxfObAn8="
 													},
 													"font": "Arial;13;0",
-													"left": 24.72998046875,
+													"left": 22.55908203125,
 													"top": 13,
-													"width": 64.57177734375,
+													"width": 59.85546875,
 													"height": 13,
 													"text": "List Exams"
 												},
@@ -20075,7 +20075,7 @@
 													"font": "Arial;13;1",
 													"left": 5,
 													"top": 13,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -21331,9 +21331,9 @@
 														"$ref": "AAAAAAGFubaLSvHdGmg="
 													},
 													"font": "Arial;13;0",
-													"left": 64.72998046875,
+													"left": 62.55908203125,
 													"top": 5,
-													"width": 60.97265625,
+													"width": 56.9609375,
 													"height": 13,
 													"text": "Add Exam"
 												},
@@ -21346,7 +21346,7 @@
 													"font": "Arial;13;1",
 													"left": 45,
 													"top": 5,
-													"width": 14.72998046875,
+													"width": 12.55908203125,
 													"height": 13,
 													"text": "sd"
 												}
@@ -22438,6 +22438,14 @@
 							}
 						}
 					]
+				},
+				{
+					"_type": "UMLPackage",
+					"_id": "AAAAAAGFuyLv09xM5BU=",
+					"_parent": {
+						"$ref": "AAAAAAGFsIqjRpaNlKM="
+					},
+					"name": "Storage"
 				}
 			]
 		}

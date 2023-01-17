@@ -127,6 +127,10 @@
       <Project>{99ce1f63-d32c-4629-9ec8-00b2dbbbd99a}</Project>
       <Name>Logic</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Storage\Storage.csproj">
+      <Project>{ac7b6a9f-650b-404e-bd55-3989e3353fc4}</Project>
+      <Name>Storage</Name>
+    </ProjectReference>
   </ItemGroup>
   <ItemGroup>
     <Resource Include="hat-diplome.png" />

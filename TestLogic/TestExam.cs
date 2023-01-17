@@ -73,5 +73,15 @@ namespace TestLogic
             Assert.Same(m, e.Module);
             Assert.Throws<Exception>(() => { e.Module = null; });
         }
+        [Fact]
+        public void TestEquals()
+        {
+            Module m = new Module() { Coef = 1, Name = "test" };
+            Exam e = new Exam() { Module = m, Coef = 3, DateExam = new DateTime(2020, 10, 20), Teacher = "Toto", IsAbsent = false, Score = 14 };
+            Module m2 = new Module() { Coef = 1, Name = "test" };
+            Exam e2 = new Exam() { Module = m2, Coef = 3, DateExam = new DateTime(2020, 10, 20), Teacher = "Toto", IsAbsent = false, Score = 14 };
+
+            Assert.Equal(e, e2);
+        }
     }
 }

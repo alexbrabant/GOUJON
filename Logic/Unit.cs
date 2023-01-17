@@ -1,14 +1,16 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.Serialization;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace Logic
 {
+    [DataContract]
     public class Unit : EducationalElement
     {
-        private List<Role> roles = new List<Role>();
+        [DataMember] private List<Role> roles = new List<Role>();
         public Role[] ListRoles()
         {
             return roles.ToArray();

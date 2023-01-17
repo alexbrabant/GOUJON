@@ -22,14 +22,13 @@ namespace NoteBook3
     {
         private Notebook notebook;
         private Exam exam;
-        //private IStorage storage;
+        private IStorage storage;
 
-        //public EditExamWindow(Notebook nb, IStorage storage)
-        public EditExamWindow(Notebook nb)
+        public EditExamWindow(Notebook nb, IStorage storage)
         {
             InitializeComponent();
             notebook = nb;
-            //this.storage = storage;
+            this.storage = storage;
             DrawModules();
 
             exam = new Exam();
@@ -61,7 +60,7 @@ namespace NoteBook3
                 exam.Teacher = teacher.Text;
 
                 notebook.AddExam(exam);
-                //storage.Save(notebook);
+                storage.Save(notebook);
                 Close();
             }
             catch (Exception ex)

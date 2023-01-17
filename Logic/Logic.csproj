@@ -33,6 +33,7 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -44,6 +45,7 @@
     <Compile Include="AvgScore.cs" />
     <Compile Include="EducationalElement.cs" />
     <Compile Include="Exam.cs" />
+    <Compile Include="IStorage.cs" />
     <Compile Include="Module.cs" />
     <Compile Include="Notebook.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

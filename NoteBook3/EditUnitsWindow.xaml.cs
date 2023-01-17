@@ -12,10 +12,12 @@ namespace NoteBook3
     public partial class EditUnitsWindow : Window
     {
         private Notebook notebook;
-        public EditUnitsWindow(Notebook notebook)
+        private IStorage storage;
+        public EditUnitsWindow(Notebook notebook, IStorage storage)
         {
             InitializeComponent();
             this.notebook = notebook;
+            this.storage = storage;
             DrawUnits();
         }
         private void DrawUnits()
@@ -34,6 +36,7 @@ namespace NoteBook3
                 if (third.ShowDialog() == true)
                 {
                     DrawUnits();
+                    storage.Save(notebook);
                 }
             }
         }
@@ -47,6 +50,7 @@ namespace NoteBook3
                 {
                     notebook.AddUnit(newUnit);
                     DrawUnits();
+                    storage.Save(notebook);
                 }
             }
             catch (Exception x)
@@ -62,6 +66,7 @@ namespace NoteBook3
                 {
                     notebook.RemoveUnit(unit);
                     DrawUnits();
+                    storage.Save(notebook);
                 }
             }
             catch (Exception x)
@@ -90,6 +95,7 @@ namespace NoteBook3
                 EditElementWindow window = new EditElementWindow(r);
                 if (window.ShowDialog() == true)
                     DrawModules();
+                    storage.Save(notebook);
             }
         }
         private void AddModule(object sender, RoutedEventArgs e)
@@ -103,6 +109,7 @@ namespace NoteBook3
                     unit.AddRole(m);
                     notebook.AddModule(m.Name);// Vérifiera si doublon
                     DrawModules();
+                    storage.Save(notebook);
                 }
             }
         }
@@ -114,6 +121,7 @@ namespace NoteBook3
                 {
                     u.RemoveRole(r);
                     DrawModules();
+                    storage.Save(notebook);
                 }
             }
         }        

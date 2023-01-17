@@ -1,13 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
+using System.Runtime.Serialization;
 
 namespace Logic
 {
+    [DataContract]
     public class Notebook
     {
-        private List<Unit> units = new List<Unit>();
-        private List<Module> modules = new List<Module>();
-        private List<Exam> exams = new List<Exam>();
+        [DataMember] private List<Unit> units = new List<Unit>();
+        [DataMember] private List<Module> modules = new List<Module>();
+        [DataMember] private List<Exam> exams = new List<Exam>();
         public Unit[] ListUnits()
         {
             return units.ToArray();

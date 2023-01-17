@@ -1,11 +1,13 @@
 ﻿using System;
+using System.Runtime.Serialization;
 
 namespace Logic
 {
+    [DataContract]
     public abstract class EducationalElement
     {
-        private string name;
-        private float coef = 0;
+        [DataMember] private string name;
+        [DataMember] private float coef = 0;
         public string Name
         {
             get => name;
@@ -27,6 +29,12 @@ namespace Logic
         public override string ToString()
         {
             return Name + " (" + coef.ToString() + ")";
+        }
+        public override bool Equals(object obj)
+        {
+            return obj is EducationalElement element &&
+                   name == element.name &&
+                   coef == element.coef;
         }
     }
 }

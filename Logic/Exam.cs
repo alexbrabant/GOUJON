@@ -1,15 +1,17 @@
 ﻿using System;
+using System.Runtime.Serialization;
 
 namespace Logic
 {
+    [DataContract]
     public class Exam
     {
-        private string teacher;
-        private DateTime dateExam = DateTime.Now;
-        private float coef = 1;
-        private bool isAbsent = true;
-        private float score = 0;
-        private Module module;
+        [DataMember] private string teacher;
+        [DataMember] private DateTime dateExam = DateTime.Now;
+        [DataMember] private float coef = 1;
+        [DataMember] private bool isAbsent = true;
+        [DataMember] private float score = 0;
+        [DataMember] private Module module;
 
         public string Teacher { get => teacher; set => teacher = value; }
         public DateTime DateExam { get => dateExam; set => dateExam = value; }
