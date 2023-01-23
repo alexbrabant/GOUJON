@@ -3,7 +3,7 @@
 namespace Logic
 {
     [DataContract]
-    public class Role : EducationalElement
+    public class ModUnit : EducationalElement
     {
         [DataMember] private Unit unit;
         [DataMember] private Module module;

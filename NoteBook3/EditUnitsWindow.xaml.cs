@@ -82,15 +82,15 @@ namespace NoteBook3
         {
             if (units.SelectedItem is Unit unit)
             {
-                var list = unit.ListRoles();
+                var list = unit.ListModUnits();
                 modules.Items.Clear();
-                foreach (Role m in list)
+                foreach (ModUnit m in list)
                     modules.Items.Add(m);
             }
         }
         private void EditModule(object sender, MouseButtonEventArgs e)
         {
-            if (modules.SelectedItem is Role r)
+            if (modules.SelectedItem is ModUnit r)
             {
                 EditElementWindow window = new EditElementWindow(r);
                 if (window.ShowDialog() == true)
@@ -102,11 +102,11 @@ namespace NoteBook3
         {
             if (units.SelectedItem is Unit unit)
             {
-                Role m = new Role();
+                ModUnit m = new ModUnit();
                 EditElementWindow window = new EditElementWindow(m);
                 if (window.ShowDialog() == true)
                 {
-                    unit.AddRole(m);
+                    unit.AddModUnit(m);
                     notebook.AddModule(m.Name);// Vérifiera si doublon
                     DrawModules();
                     storage.Save(notebook);
@@ -115,11 +115,11 @@ namespace NoteBook3
         }
         private void RemoveModule(object sender, RoutedEventArgs e)
         {
-            if (modules.SelectedItem is Role r)
+            if (modules.SelectedItem is ModUnit r)
             {
                 if (units.SelectedItem is Unit u)
                 {
-                    u.RemoveRole(r);
+                    u.RemoveModUnit(r);
                     DrawModules();
                     storage.Save(notebook);
                 }

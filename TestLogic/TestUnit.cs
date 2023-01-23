@@ -13,7 +13,7 @@ namespace TestLogic
         public void TestListRoles()
         {
             Unit unit = new Unit();
-            var list = unit.ListRoles();
+            var list = unit.ListModUnits();
             Assert.Empty(list);
             // pas d'autre test possible pour l'instant
         }
@@ -21,11 +21,11 @@ namespace TestLogic
         public void TestAdd()
         {
             Unit unit = new Unit();
-            Role r = new Role();
+            ModUnit r = new ModUnit();
             r.Coef = 1.5f;
             r.Name = "test";
-            unit.AddRole(r);
-            var list = unit.ListRoles();
+            unit.AddModUnit(r);
+            var list = unit.ListModUnits();
             Assert.Single(list);
             Assert.Same(r, list[0]);
         }
@@ -34,20 +34,20 @@ namespace TestLogic
         public void TestRemove()
         {
             Unit unit = new Unit();
-            Role m = new Role();
+            ModUnit m = new ModUnit();
             m.Coef = 1.5f;
             m.Name = "test";
-            unit.AddRole(m);
-            unit.RemoveRole(m);
-            var list = unit.ListRoles();
+            unit.AddModUnit(m);
+            unit.RemoveModUnit(m);
+            var list = unit.ListModUnits();
             Assert.Empty(list);
-            unit.AddRole(m);
-            Role m2 = new Role();
+            unit.AddModUnit(m);
+            ModUnit m2 = new ModUnit();
             m2.Coef = 3;
             m2.Name = "dummy";
-            unit.AddRole(m2);
-            unit.RemoveRole(m);
-            list = unit.ListRoles();
+            unit.AddModUnit(m2);
+            unit.RemoveModUnit(m);
+            list = unit.ListModUnits();
             Assert.Single(list);
             Assert.Same(m2, list[0]);
         }

@@ -1,32 +1,28 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
+﻿using System.Collections.Generic;
 using System.Runtime.Serialization;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Logic
 {
     [DataContract]
     public class Unit : EducationalElement
     {
-        [DataMember] private List<Role> roles = new List<Role>();
-        public Role[] ListRoles()
+        [DataMember] private List<ModUnit> modUnit = new List<ModUnit>();
+        public ModUnit[] ListModUnits()
         {
-            return roles.ToArray();
+            return modUnit.ToArray();
         }
-        public void AddRole(Role r)
+        public void AddModUnit(ModUnit r)
         {
-            roles.Add(r);
+            modUnit.Add(r);
         }
-        public void RemoveRole(Role r)
+        public void RemoveModUnit(ModUnit r)
         {
-            roles.Remove(r);
+            modUnit.Remove(r);
         }        
         public AvgScore[] ComputeAverages(IEnumerable<Exam> exams)
         {
             List<AvgScore> avgScores = new List<AvgScore>();
-            foreach (Role r in roles)
+            foreach (ModUnit r in modUnit)
             {
                 Module m = new Module();
                 m.Name = r.Name;
