@@ -6,18 +6,20 @@ namespace Logic
     [DataContract]
     public class Unit : EducationalElement
     {
-        [DataMember] private List<ModUnit> modUnit = new List<ModUnit>();
+        [DataMember] private List<ModUnit> modUnits = new List<ModUnit>();
+        private IEnumerable<ModUnit> modUnit;
+
         public ModUnit[] ListModUnits()
         {
-            return modUnit.ToArray();
+            return modUnits.ToArray();
         }
         public void AddModUnit(ModUnit r)
         {
-            modUnit.Add(r);
+            modUnits.Add(r);
         }
         public void RemoveModUnit(ModUnit r)
         {
-            modUnit.Remove(r);
+            modUnits.Remove(r);
         }        
         public AvgScore[] ComputeAverages(IEnumerable<Exam> exams)
         {
